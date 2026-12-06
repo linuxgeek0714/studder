@@ -1,0 +1,6 @@
+*.wav
+output/
+sample_drop/
+__pycache__/
+*.pyc
+.DS_Store
